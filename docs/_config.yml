@@ -1,0 +1,32 @@
+title: OMNI
+description: Meridian Invest — Advisor Sales Management Platform
+remote_theme: just-the-docs/just-the-docs
+url: https://paul-agada.github.io
+baseurl: /omni
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+
+search_enabled: true
+heading_anchors: true
+color_scheme: omni
+aux_links:
+  Repository: https://github.com/paul-agada/omni
+aux_links_new_tab: true
+
+mermaid:
+  version: "10.9.1"
+
+callouts:
+  note:
+    title: Note
+    color: green
+  warning:
+    title: Warning
+    color: red
+
+back_to_top: true
+back_to_top_text: Back to top
+
+footer_content: 'OMNI · Meridian Invest · demonstration programme · frozen clock 2026-08-25'

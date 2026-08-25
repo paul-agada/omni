@@ -1,0 +1,15 @@
+.DS_Store
+WhatsApp Image*.jpeg
+WhatsApp Image*.jpg
+node_modules/
+dist/
+.next/
+.expo/
+*.log
+.env
+.env.*
+!.env.example
+coverage/
+.turbo/
+.cache/
+var/legacy/
