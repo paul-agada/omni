@@ -4,7 +4,7 @@ Advisor Sales Management Platform for **Meridian Invest**.
 
 Field sales for licensed unit-trust Advisers: tablet in the Book, HQ watching the country, CSV seam into a simulated registry. Orders originate in OMNI. Holdings and prices are imported.
 
-**Specification:** [paul-agada.github.io/omni](https://paul-agada.github.io/omni/)
+**Specification:** [paul-agada.github.io/Meridian-invest](https://paul-agada.github.io/Meridian-invest/)
 
 | Document | What it is |
 |---|---|
