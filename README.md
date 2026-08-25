@@ -11,6 +11,7 @@ Field sales for licensed unit-trust Advisers: tablet in the Book, HQ watching th
 | [BRS](docs/brs.md) | Why it exists, stakeholders, objectives, business rules |
 | [FRS](docs/frs.md) | What it must do, by module, with requirement IDs |
 | [Domain](docs/domain.md) | Ubiquitous language, invariants, worked scenarios |
+| [Architecture](docs/architecture.md) | Hexagonal plan, seams, and monorepo layout |
 | [CONTEXT.md](CONTEXT.md) | Glossary for code |
 
 This directory is the repository root. Applications and packages will land here, not in a nested project folder.

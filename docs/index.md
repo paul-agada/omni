@@ -18,7 +18,8 @@ This site is the specification. Code lives in the same repository.
 1. [Business Requirements]({{ site.baseurl }}/brs) — why it exists, who it is for, what “done” means
 2. [Functional Requirements]({{ site.baseurl }}/frs) — what it must do, by module, with IDs
 3. [Domain]({{ site.baseurl }}/domain) — the words, the model, the scenarios
-4. [Source slides]({{ site.baseurl }}/source) — the four pictures this programme was restated from
+4. [Architecture]({{ site.baseurl }}/architecture) — hexagonal plan, seams, and monorepo layout
+5. [Source slides]({{ site.baseurl }}/source) — the four pictures this programme was restated from
 
 ## Programme lock
 
@@ -47,6 +48,6 @@ The BRS is satisfied when this script runs without apology:
 ```
 .
 ├── CONTEXT.md          # glossary for code
-├── docs/               # this site (BRS, FRS, Domain)
+├── docs/               # this site (BRS, FRS, Domain, Architecture)
 └── (apps and packages follow)
 ```
